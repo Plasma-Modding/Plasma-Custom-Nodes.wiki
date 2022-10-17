@@ -7,6 +7,7 @@
 4. Create the node using `PlasmaModding.CustomNodeManager.CreateNode`
 
 # `PlasmaModding.CustomNodeManager`
+> This class is static. It should not be instantiated, all methods can be called directly on the type `PlasmaModding.CustomNodeManager`
 #### - [Creating Gestalt For Node](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method) 
    - [Create Gestalt](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method#creategestalttype-string-string-agentcategoryenum): `PlasmaModding.CustomNodeManager.CreateGestalt(Type, string, string?, AgentCategoryEnum)`
 #### - [Add Ports to Gestalt](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Creation-Methods)
@@ -19,3 +20,8 @@
    - [Custom Category](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Custom-Category-Method#customcategorystring): `CustomCategory(string)`
 
 # `PlasmaModding.CustomAgent`
+> This class should only be extended, not instantiated. The reason it is not an interface is because the `Agent` class is not an interface
+#### - [Writing an Agent Class]
+#### - [Node Operations]
+   - [Get Property]
+   - [Write Output]
