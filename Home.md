@@ -1,4 +1,3 @@
-Using Custom Node Library:
 # Create a custom node using this Library
 *Note: This library requires that its methods are called before `[Assembly-CSharp.dll]Holder.Awake` so make sure the mod entry is happening at least prior to that*
 
