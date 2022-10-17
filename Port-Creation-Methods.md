@@ -32,7 +32,7 @@ public static AgentGestalt.Port CreatePropertyPort(AgentGestalt gestalt, string 
 - **`gestalt`**
 <br>The gestalt for the custom node, can be created using [`PlasmaModding.CustomNodeManager.CreateGestalt`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method)
 - **`name`**
-<br>The display name for the port in-game and the name it will be referenced by in a class extending `CustomAgent` if `reference_name` is `null`
+<br>The display name for the port in-game and the name it will be referenced by when calling [`PlasmaModding.CustomAgent.GetProperty`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Operations#getpropertystring) if `reference_name` is `null`
 - **`description`**
 <br>The description for the port in-game
 ### Named Arguments
@@ -43,7 +43,7 @@ public static AgentGestalt.Port CreatePropertyPort(AgentGestalt gestalt, string 
 - **`defaultData`** - default: `null`
 <br>`Behavior.Data` object matching the type specified by the parameter `datatype` describing what the default value of the property should be
 - **`reference_name`** - default: `null`
-<br>If this value is not `null`, this string will be used to reference the port in a class extending `CustomAgent` instead of `name`, Must use if multiple property ports with the same name are present
+<br>If this value is not `null`, this string will be used to reference the port when calling [`PlasmaModding.CustomAgent.GetProperty`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Operations#getpropertystring) instead of `name`, Must use if multiple property ports with the same name are present
 ## Returns:
 - New `AgentGestalt.Port` object for a port.
 ## Result:
@@ -62,7 +62,7 @@ public static AgentGestalt.Port CreatePropertyPort(AgentGestalt gestalt, string 
 - **`gestalt`**
 <br>The gestalt for the custom node, can be created using [`PlasmaModding.CustomNodeManager.CreateGestalt`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method)
 - **`name`**
-<br>The display name for the port in-game and the name it will be referenced by in a class extending `CustomAgent` if `reference_name` is `null`
+<br>The display name for the port in-game and the name it will be referenced by when calling [`PlasmaModding.CustomAgent.WriteOutput`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Creation-Methods#createoutputportagentgestalt-string-string-behaviordatatypes-bool-behaviordata-string) if `reference_name` is `null`
 - **`description`**
 <br>The description for the port in-game
 ### Named Arguments
@@ -73,7 +73,7 @@ public static AgentGestalt.Port CreatePropertyPort(AgentGestalt gestalt, string 
 - **`defaultData`** - default: `null`
 <br>`Behavior.Data` object matching the type specified by the parameter `datatype` describing what the default value of the property should be
 - **`reference_name`** - default: `null`
-<br>If this value is not `null`, this string will be used to reference the port in a class extending `CustomAgent` instead of `name`, Must use if multiple output ports with the same name are present
+<br>If this value is not `null`, this string will be used to reference the port when calling [`PlasmaModding.CustomAgent.WriteOutput`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Creation-Methods#createoutputportagentgestalt-string-string-behaviordatatypes-bool-behaviordata-string) instead of `name`, Must use if multiple output ports with the same name are present
 ## Returns:
 - New `AgentGestalt.Port` object for a port.
 ## Result:
