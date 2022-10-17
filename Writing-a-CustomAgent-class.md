@@ -24,7 +24,7 @@ public void AppropriateFunctionName(Behavior.SketchNode node){
 }
 ```
 You will often find yourself wanting to read from property nodes and write to output nodes.
-To get a property, use [`GetProperty(string)`]() to get a property and [`WriteOutput(string, Behavior.Data)`]() to write data to an output port.
+To get a property, use [`GetProperty(string)`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Operations#getpropertystring) to get a property and [`WriteOutput(string, Behavior.Data)`](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Operations#writeoutputstring-behaviordata) to write data to an output port.
 <br>_Note that `GetProperty` returns an `AgentProperty`, to get the `Data` from the property, do `AgentProperty.GetValue()`_
 
 ***
