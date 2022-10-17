@@ -7,8 +7,6 @@ Using Custom Node Library:
 3. Add any ports to the gestalt using `CustomNodeManager.CreateCommandPort`, `CustomNodeManager.CreatePropertyPort` and `CustomNodeManager.CreateNode`
 4. Create the node using `CustomNodeManager.CreateNode`
 
-For extra information on each function and class, view the [Wiki](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki)
-
 # Methods
 #### - [Creating Gestalt For Node](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method) 
    - [Create Gestalt](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method#creategestalttype-string-string-agentcategoryenum): `PlasmaModding.CustomNodeManager.CreateGestalt(Type, string, string?, AgentCategoryEnum)`
