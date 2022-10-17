@@ -21,7 +21,7 @@
 
 # `PlasmaModding.CustomAgent`
 > This class should only be extended, not instantiated. The reason it is not an interface is because the `Agent` class is not an interface
-#### - [Writing an Agent Class](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Writing-a-CustomAgent-class)
+#### - [Writing A CustomAgent Class](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Writing-a-CustomAgent-class)
 #### - [Node Operations]
    - [Get Property]
    - [Write Output]
