@@ -7,7 +7,7 @@ Using Custom Node Library:
 3. Add any ports to the gestalt using `PlasmaModding.CustomNodeManager.CreateCommandPort`, `PlasmaModding.CustomNodeManager.CreatePropertyPort` and `PlasmaModding.CustomNodeManager.CreateNode`
 4. Create the node using `PlasmaModding.CustomNodeManager.CreateNode`
 
-# `PlasmaModding.CustomNodeManager` Methods
+# `PlasmaModding.CustomNodeManager`
 #### - [Creating Gestalt For Node](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method) 
    - [Create Gestalt](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/CreateGestalt-Method#creategestalttype-string-string-agentcategoryenum): `PlasmaModding.CustomNodeManager.CreateGestalt(Type, string, string?, AgentCategoryEnum)`
 #### - [Add Ports to Gestalt](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Port-Creation-Methods)
@@ -18,3 +18,5 @@ Using Custom Node Library:
    - [Create Node](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Create-Node-Method#createnodeagentgestalt-string): `CreateNode(AgentGestalt, string)`
 #### - [Getting/Creating Custom Categories](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Custom-Category-Method)
    - [Custom Category](https://github.com/Plasma-Modding/Plasma-Custom-Nodes/wiki/Custom-Category-Method#customcategorystring): `CustomCategory(string)`
+
+# `PlasmaModding.CustomAgent`
